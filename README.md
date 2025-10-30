@@ -29,7 +29,7 @@ Descripción: Los clientes (web o móvil) se conectan al balanceador, que distri
 
 Código de diagrama de flujo para usar en editores como [Mermaid Live Editor](https://mermaid.live)
 
-```mermaid
+```plaintext
 flowchart LR
     subgraph Clients
         Mobile[Cliente móvil]
